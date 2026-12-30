@@ -1,0 +1,18 @@
+{
+  "id": "no-washout-tokens",
+  "title": "No Washout Tokens",
+  "description": "Client-side opt-in module for Foundry VTT v13 and v14 that prevents overlapping light sources and intense colored lighting animations from washing out tokens and scene art, while preserving Dynamic Token Rings, overhead tiles, occlusion, weather, and shaders.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "url": "https://github.com/AutoDave91/No-Washout-Tokens",
+  "manifest": "https://github.com/AutoDave91/No-Washout-Tokens/releases/latest/download/module.json",
+  "download": "https://github.com/AutoDave91/No-Washout-Tokens/releases/download/v1.0.0/no-washout-tokens.zip",
+  "license": "LICENSE",
+  "readme": "README.md"
+}
